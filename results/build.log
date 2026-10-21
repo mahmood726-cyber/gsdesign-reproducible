@@ -397,7 +397,7 @@ RPACT-REFERENCE: G=24 exact designs, S=6 scenarios, replay rows=1341871 (468.4 s
                         P(Cross) if delta=0   0.0250   0.0250
                         P(Cross) if delta=1   0.8000   0.0000
 WORKED EXAMPLE: upper bounds 4.3326, 2.9631, 2.3590, 2.0141; inflation 1.019637
-APP fixed: A=60 designs=373 G=24 S=6 (69.3 s) -> C:\Users\User\lanes\p27-gsd\build-work\app_fixed.json
+APP fixed: A=60 designs=373 G=24 S=6 (69.3 s) -> <BUILD_WORK>\app_fixed.json
 EXTRAS: AdaptSim normalCDF max |error| 7.45e-8 at z=0.717; K=10 design ms 75/67/1110/98
 Planted defect P1 (B-K4-a0.025-b0.1-LDOF-t1 upper bound look 2 x (1 + 1e-8)): gate1a 15207/15208 -> FAIL as required
 Planted defect P2 (configuration C-T1-LDOF-t1 dropped from the app output): gate1a 15188/15208 -> FAIL as required

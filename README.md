@@ -83,6 +83,12 @@ Runtime: ... seconds
 10753978/10753978 checks pass (fixed app, allmeta 72fa15c765a937dfb4188946aaa0bd5079d1350c)
 ```
 
+Fresh validation: `results/validate_git_archive.log` is the complete output of `Rscript validate.R` run from a `git archive`
+export of archive commit c53cd30 extracted to an empty directory (R 4.6.0, gsDesign 3.11.0, rpact 4.4.0, Node 24.13.0;
+runtime 1,110 s; exit status 0); `python analysis/verify_archive.py` in the same copy printed ARCHIVE PASS. The first such
+run (commit 5843d02) failed closed at the corpus check — under `sys.source(keep.source = FALSE)` R kept no parse data, so the
+vignette scanner found no calls; fixed in c53cd30. `results/build.log` is the archive build (`analysis/build_results.R`).
+
 The original engines are not re-run by `validate.R` (about 1.3 hours, because their run time is exponential in the
 number of looks); their outputs are archived in `results/app_original.json` and `results/app_adaptsim.json` and can be
 regenerated with `node harness/run_app.js original app/original <dir>` (and `adaptsim app/adaptsim/adaptsim.html`).

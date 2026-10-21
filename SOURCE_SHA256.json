@@ -4,7 +4,7 @@
  "CITATION.cff": "4c67a66fe557f03b6284fcdb4b5ac5dca0430d56d84e990e5d0b7129b8614c6e",
  "LICENSE": "e55dda282116cdbc38359d7dd2de37697a721a2ee38b09df6a553d0102e3060b",
  "PREREG.md": "e77753cf83cd88f531e1ef5c85f3a0e23ad3fc25e3516226048b2efb0d17e7af",
- "README.md": "f3c810870380f07514a96c2a38bbb636e94493503a48b66d3905185e6f8ffdc2",
+ "README.md": "2c7d5d9ff68afe81824203297e08f7f08f490dbb02ed9669a5d3b0916bffafea",
  "analysis/build_results.R": "6124dd50b3a2d388eade5065f804f47e06dd3b5319f04a1d0031a0064e8603d1",
  "analysis/compare.R": "504f87abc7c1ca4f98390e80d32160081c9c82eb4579b8db3b8847adf0b06c44",
  "analysis/extras.js": "180ad0f5bf335d3a9cc28f4ba0e9a2ed349fda5ec7120e201419bda37b44756a",
@@ -72,7 +72,7 @@
  "results/app_adaptsim.json": "e8bd76ca3f9ef0da180bc8c637ee1ed4c92f491176b5b8d2d3099a2297506256",
  "results/app_fixed.json": "9774f1251328c216ef3e4adee02c69d005d8912a4c3fc03ec803a9df428331bf",
  "results/app_original.json": "2050427dcb9b9cd63e4df2c2899e7b7e0735f7963a581743274b219e9bd07348",
- "results/build.log": "906e3ad3705741f038b3c5f30f641320658edb4ab3fb8eb82bbbc5225e868eac",
+ "results/build.log": "f069cbf8344da013e6e6c2f8da7e1973f92a828375dd82f3ecbbe0df2ad2af27",
  "results/comparison_adaptsim.json": "02a20fbae6d3c0d36aef8228ab9f0ca7f882d1a397b70e1a0bc15d4e5d136184",
  "results/comparison_fixed.json": "af9aa4729ace2cecfd3ccc05a3fee6c31bffd37f32e1b439fed56ed250384f6a",
  "results/comparison_original.json": "75f9be02d2973d4392592bdf91742917f497eea2ad65149cbed403e26e0bc0cb",
@@ -82,6 +82,7 @@
  "results/ref_gsdesign.json": "ebedc2c3ee1e389713a3c08cfd5456f1eba17fa0e2e87436e86e1309c5c4cca2",
  "results/ref_rpact.json": "88db01c57fd52a8bfaeb70a0e7737b82fa3d919a88c652b289f75149553d5106",
  "results/replay_sha256.json": "710f0ffcd404acc5b2db1853c37d0310256b3424b230108a1d97ef5f401ef64c",
+ "results/validate_git_archive.log": "ee6d89cf4b4090871211a85e9419a82e7ecc76fc7eb9197ba29fbc1daf5d8bb1",
  "results/worked_example_gsdesign.json": "c6fad6a0f9636947f2cfd04f40082a0cdbb1cf04f48c6f01e09c1761419b0357",
  "validate.R": "46514910fdcffce6d563f655314feea124d9e9053923d2c9eb21d2b21a2e435d"
 }

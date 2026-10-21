@@ -1,0 +1,416 @@
+# Rscript validate.R, run from a `git archive` export of archive commit c53cd30 (extracted to an empty directory),
+# R_ENVIRON_USER=NUL, R_LIBS_USER=<R_LIBS_USER>; host BASEIMAGE, 2026-10-21. Exit status 0.
+.libPaths():
+[1] "<R_LIBS_USER>"   "C:/Program Files/R/R-4.6.0/library"
+R version 4.6.0 (2026-04-24 ucrt) 
+       R gsDesign    rpact jsonlite 
+ "4.6.0" "3.11.0"  "4.4.0"  "2.0.0" 
+Version check PASS (node v24.13.0)
+ 
+package 'jsonlite' was built under R version 4.6.1 
+Input SHA-256 checks PASS: 85 files
+CORPUS: A=60 spending sets (1380 values), designs B=320 C=48 D=5, G=24, S=6; vignette calls scanned=31
+Corpus regeneration: 19.3 s
+Warning message:
+package 'gsDesign' was built under R version 4.6.1 
+Corpus regeneration PASS (byte-identical)
+B-K2-a0.025-b0.1-LDOF-t1 ok ok 
+B-K2-a0.025-b0.1-LDOF-t2 ok not run 
+B-K2-a0.025-b0.1-LDOF-t3 ok not run 
+B-K2-a0.025-b0.1-LDOF-t4 ok error 
+B-K2-a0.025-b0.1-LDPocock-t1 ok ok 
+B-K2-a0.025-b0.1-LDPocock-t2 ok not run 
+B-K2-a0.025-b0.1-LDPocock-t3 ok not run 
+B-K2-a0.025-b0.1-LDPocock-t4 ok error 
+B-K2-a0.025-b0.1-Power_3-t1 ok ok 
+B-K2-a0.025-b0.1-Power_3-t2 ok not run 
+B-K2-a0.025-b0.1-Power_3-t3 ok not run 
+B-K2-a0.025-b0.1-Power_3-t4 ok error 
+B-K2-a0.025-b0.1-HSD_-4-t1 ok ok 
+B-K2-a0.025-b0.1-HSD_-4-t2 ok not run 
+B-K2-a0.025-b0.1-HSD_-4-t3 ok not run 
+B-K2-a0.025-b0.1-HSD_-4-t4 ok error 
+B-K2-a0.025-b0.2-LDOF-t1 ok ok 
+B-K2-a0.025-b0.2-LDOF-t2 ok not run 
+B-K2-a0.025-b0.2-LDOF-t3 ok not run 
+B-K2-a0.025-b0.2-LDOF-t4 ok error 
+B-K2-a0.025-b0.2-LDPocock-t1 ok ok 
+B-K2-a0.025-b0.2-LDPocock-t2 ok not run 
+B-K2-a0.025-b0.2-LDPocock-t3 ok not run 
+B-K2-a0.025-b0.2-LDPocock-t4 ok error 
+B-K2-a0.025-b0.2-Power_3-t1 ok ok 
+B-K2-a0.025-b0.2-Power_3-t2 ok not run 
+B-K2-a0.025-b0.2-Power_3-t3 ok not run 
+B-K2-a0.025-b0.2-Power_3-t4 ok error 
+B-K2-a0.025-b0.2-HSD_-4-t1 ok ok 
+B-K2-a0.025-b0.2-HSD_-4-t2 ok not run 
+B-K2-a0.025-b0.2-HSD_-4-t3 ok not run 
+B-K2-a0.025-b0.2-HSD_-4-t4 ok error 
+B-K2-a0.05-b0.1-LDOF-t1 ok ok 
+B-K2-a0.05-b0.1-LDOF-t2 ok not run 
+B-K2-a0.05-b0.1-LDOF-t3 ok not run 
+B-K2-a0.05-b0.1-LDOF-t4 ok error 
+B-K2-a0.05-b0.1-LDPocock-t1 ok ok 
+B-K2-a0.05-b0.1-LDPocock-t2 ok not run 
+B-K2-a0.05-b0.1-LDPocock-t3 ok not run 
+B-K2-a0.05-b0.1-LDPocock-t4 ok error 
+B-K2-a0.05-b0.1-Power_3-t1 ok ok 
+B-K2-a0.05-b0.1-Power_3-t2 ok not run 
+B-K2-a0.05-b0.1-Power_3-t3 ok not run 
+B-K2-a0.05-b0.1-Power_3-t4 ok error 
+B-K2-a0.05-b0.1-HSD_-4-t1 ok ok 
+B-K2-a0.05-b0.1-HSD_-4-t2 ok not run 
+B-K2-a0.05-b0.1-HSD_-4-t3 ok not run 
+B-K2-a0.05-b0.1-HSD_-4-t4 ok error 
+B-K2-a0.05-b0.2-LDOF-t1 ok ok 
+B-K2-a0.05-b0.2-LDOF-t2 ok not run 
+B-K2-a0.05-b0.2-LDOF-t3 ok not run 
+B-K2-a0.05-b0.2-LDOF-t4 ok error 
+B-K2-a0.05-b0.2-LDPocock-t1 ok ok 
+B-K2-a0.05-b0.2-LDPocock-t2 ok not run 
+B-K2-a0.05-b0.2-LDPocock-t3 ok not run 
+B-K2-a0.05-b0.2-LDPocock-t4 ok error 
+B-K2-a0.05-b0.2-Power_3-t1 ok ok 
+B-K2-a0.05-b0.2-Power_3-t2 ok not run 
+B-K2-a0.05-b0.2-Power_3-t3 ok not run 
+B-K2-a0.05-b0.2-Power_3-t4 ok error 
+B-K2-a0.05-b0.2-HSD_-4-t1 ok ok 
+B-K2-a0.05-b0.2-HSD_-4-t2 ok not run 
+B-K2-a0.05-b0.2-HSD_-4-t3 ok not run 
+B-K2-a0.05-b0.2-HSD_-4-t4 ok error 
+B-K3-a0.025-b0.1-LDOF-t1 ok ok 
+B-K3-a0.025-b0.1-LDOF-t2 ok not run 
+B-K3-a0.025-b0.1-LDOF-t3 ok not run 
+B-K3-a0.025-b0.1-LDOF-t4 ok error 
+B-K3-a0.025-b0.1-LDPocock-t1 ok ok 
+B-K3-a0.025-b0.1-LDPocock-t2 ok not run 
+B-K3-a0.025-b0.1-LDPocock-t3 ok not run 
+B-K3-a0.025-b0.1-LDPocock-t4 ok error 
+B-K3-a0.025-b0.1-Power_3-t1 ok ok 
+B-K3-a0.025-b0.1-Power_3-t2 ok not run 
+B-K3-a0.025-b0.1-Power_3-t3 ok not run 
+B-K3-a0.025-b0.1-Power_3-t4 ok error 
+B-K3-a0.025-b0.1-HSD_-4-t1 ok ok 
+B-K3-a0.025-b0.1-HSD_-4-t2 ok not run 
+B-K3-a0.025-b0.1-HSD_-4-t3 ok not run 
+B-K3-a0.025-b0.1-HSD_-4-t4 ok error 
+B-K3-a0.025-b0.2-LDOF-t1 ok ok 
+B-K3-a0.025-b0.2-LDOF-t2 ok not run 
+B-K3-a0.025-b0.2-LDOF-t3 ok not run 
+B-K3-a0.025-b0.2-LDOF-t4 ok error 
+B-K3-a0.025-b0.2-LDPocock-t1 ok ok 
+B-K3-a0.025-b0.2-LDPocock-t2 ok not run 
+B-K3-a0.025-b0.2-LDPocock-t3 ok not run 
+B-K3-a0.025-b0.2-LDPocock-t4 ok error 
+B-K3-a0.025-b0.2-Power_3-t1 ok ok 
+B-K3-a0.025-b0.2-Power_3-t2 ok not run 
+B-K3-a0.025-b0.2-Power_3-t3 ok not run 
+B-K3-a0.025-b0.2-Power_3-t4 ok error 
+B-K3-a0.025-b0.2-HSD_-4-t1 ok ok 
+B-K3-a0.025-b0.2-HSD_-4-t2 ok not run 
+B-K3-a0.025-b0.2-HSD_-4-t3 ok not run 
+B-K3-a0.025-b0.2-HSD_-4-t4 ok error 
+B-K3-a0.05-b0.1-LDOF-t1 ok ok 
+B-K3-a0.05-b0.1-LDOF-t2 ok not run 
+B-K3-a0.05-b0.1-LDOF-t3 ok not run 
+B-K3-a0.05-b0.1-LDOF-t4 ok error 
+B-K3-a0.05-b0.1-LDPocock-t1 ok ok 
+B-K3-a0.05-b0.1-LDPocock-t2 ok not run 
+B-K3-a0.05-b0.1-LDPocock-t3 ok not run 
+B-K3-a0.05-b0.1-LDPocock-t4 ok error 
+B-K3-a0.05-b0.1-Power_3-t1 ok ok 
+B-K3-a0.05-b0.1-Power_3-t2 ok not run 
+B-K3-a0.05-b0.1-Power_3-t3 ok not run 
+B-K3-a0.05-b0.1-Power_3-t4 ok error 
+B-K3-a0.05-b0.1-HSD_-4-t1 ok ok 
+B-K3-a0.05-b0.1-HSD_-4-t2 ok not run 
+B-K3-a0.05-b0.1-HSD_-4-t3 ok not run 
+B-K3-a0.05-b0.1-HSD_-4-t4 ok error 
+B-K3-a0.05-b0.2-LDOF-t1 ok ok 
+B-K3-a0.05-b0.2-LDOF-t2 ok not run 
+B-K3-a0.05-b0.2-LDOF-t3 ok not run 
+B-K3-a0.05-b0.2-LDOF-t4 ok error 
+B-K3-a0.05-b0.2-LDPocock-t1 ok ok 
+B-K3-a0.05-b0.2-LDPocock-t2 ok not run 
+B-K3-a0.05-b0.2-LDPocock-t3 ok not run 
+B-K3-a0.05-b0.2-LDPocock-t4 ok error 
+B-K3-a0.05-b0.2-Power_3-t1 ok ok 
+B-K3-a0.05-b0.2-Power_3-t2 ok not run 
+B-K3-a0.05-b0.2-Power_3-t3 ok not run 
+B-K3-a0.05-b0.2-Power_3-t4 ok error 
+B-K3-a0.05-b0.2-HSD_-4-t1 ok ok 
+B-K3-a0.05-b0.2-HSD_-4-t2 ok not run 
+B-K3-a0.05-b0.2-HSD_-4-t3 ok not run 
+B-K3-a0.05-b0.2-HSD_-4-t4 ok error 
+B-K4-a0.025-b0.1-LDOF-t1 ok ok 
+B-K4-a0.025-b0.1-LDOF-t2 ok not run 
+B-K4-a0.025-b0.1-LDOF-t3 ok not run 
+B-K4-a0.025-b0.1-LDOF-t4 ok error 
+B-K4-a0.025-b0.1-LDPocock-t1 ok ok 
+B-K4-a0.025-b0.1-LDPocock-t2 ok not run 
+B-K4-a0.025-b0.1-LDPocock-t3 ok not run 
+B-K4-a0.025-b0.1-LDPocock-t4 ok error 
+B-K4-a0.025-b0.1-Power_3-t1 ok ok 
+B-K4-a0.025-b0.1-Power_3-t2 ok not run 
+B-K4-a0.025-b0.1-Power_3-t3 ok not run 
+B-K4-a0.025-b0.1-Power_3-t4 ok error 
+B-K4-a0.025-b0.1-HSD_-4-t1 ok ok 
+B-K4-a0.025-b0.1-HSD_-4-t2 ok not run 
+B-K4-a0.025-b0.1-HSD_-4-t3 ok not run 
+B-K4-a0.025-b0.1-HSD_-4-t4 ok error 
+B-K4-a0.025-b0.2-LDOF-t1 ok ok 
+B-K4-a0.025-b0.2-LDOF-t2 ok not run 
+B-K4-a0.025-b0.2-LDOF-t3 ok not run 
+B-K4-a0.025-b0.2-LDOF-t4 ok error 
+B-K4-a0.025-b0.2-LDPocock-t1 ok ok 
+B-K4-a0.025-b0.2-LDPocock-t2 ok not run 
+B-K4-a0.025-b0.2-LDPocock-t3 ok not run 
+B-K4-a0.025-b0.2-LDPocock-t4 ok error 
+B-K4-a0.025-b0.2-Power_3-t1 ok ok 
+B-K4-a0.025-b0.2-Power_3-t2 ok not run 
+B-K4-a0.025-b0.2-Power_3-t3 ok not run 
+B-K4-a0.025-b0.2-Power_3-t4 ok error 
+B-K4-a0.025-b0.2-HSD_-4-t1 ok ok 
+B-K4-a0.025-b0.2-HSD_-4-t2 ok not run 
+B-K4-a0.025-b0.2-HSD_-4-t3 ok not run 
+B-K4-a0.025-b0.2-HSD_-4-t4 ok error 
+B-K4-a0.05-b0.1-LDOF-t1 ok ok 
+B-K4-a0.05-b0.1-LDOF-t2 ok not run 
+B-K4-a0.05-b0.1-LDOF-t3 ok not run 
+B-K4-a0.05-b0.1-LDOF-t4 ok error 
+B-K4-a0.05-b0.1-LDPocock-t1 ok ok 
+B-K4-a0.05-b0.1-LDPocock-t2 ok not run 
+B-K4-a0.05-b0.1-LDPocock-t3 ok not run 
+B-K4-a0.05-b0.1-LDPocock-t4 ok error 
+B-K4-a0.05-b0.1-Power_3-t1 ok ok 
+B-K4-a0.05-b0.1-Power_3-t2 ok not run 
+B-K4-a0.05-b0.1-Power_3-t3 ok not run 
+B-K4-a0.05-b0.1-Power_3-t4 ok error 
+B-K4-a0.05-b0.1-HSD_-4-t1 ok ok 
+B-K4-a0.05-b0.1-HSD_-4-t2 ok not run 
+B-K4-a0.05-b0.1-HSD_-4-t3 ok not run 
+B-K4-a0.05-b0.1-HSD_-4-t4 ok error 
+B-K4-a0.05-b0.2-LDOF-t1 ok ok 
+B-K4-a0.05-b0.2-LDOF-t2 ok not run 
+B-K4-a0.05-b0.2-LDOF-t3 ok not run 
+B-K4-a0.05-b0.2-LDOF-t4 ok error 
+B-K4-a0.05-b0.2-LDPocock-t1 ok ok 
+B-K4-a0.05-b0.2-LDPocock-t2 ok not run 
+B-K4-a0.05-b0.2-LDPocock-t3 ok not run 
+B-K4-a0.05-b0.2-LDPocock-t4 ok error 
+B-K4-a0.05-b0.2-Power_3-t1 ok ok 
+B-K4-a0.05-b0.2-Power_3-t2 ok not run 
+B-K4-a0.05-b0.2-Power_3-t3 ok not run 
+B-K4-a0.05-b0.2-Power_3-t4 ok error 
+B-K4-a0.05-b0.2-HSD_-4-t1 ok ok 
+B-K4-a0.05-b0.2-HSD_-4-t2 ok not run 
+B-K4-a0.05-b0.2-HSD_-4-t3 ok not run 
+B-K4-a0.05-b0.2-HSD_-4-t4 ok error 
+B-K5-a0.025-b0.1-LDOF-t1 ok ok 
+B-K5-a0.025-b0.1-LDOF-t2 ok not run 
+B-K5-a0.025-b0.1-LDOF-t3 ok not run 
+B-K5-a0.025-b0.1-LDOF-t4 ok error 
+B-K5-a0.025-b0.1-LDPocock-t1 ok ok 
+B-K5-a0.025-b0.1-LDPocock-t2 ok not run 
+B-K5-a0.025-b0.1-LDPocock-t3 ok not run 
+B-K5-a0.025-b0.1-LDPocock-t4 ok error 
+B-K5-a0.025-b0.1-Power_3-t1 ok ok 
+B-K5-a0.025-b0.1-Power_3-t2 ok not run 
+B-K5-a0.025-b0.1-Power_3-t3 ok not run 
+B-K5-a0.025-b0.1-Power_3-t4 ok error 
+B-K5-a0.025-b0.1-HSD_-4-t1 ok ok 
+B-K5-a0.025-b0.1-HSD_-4-t2 ok not run 
+B-K5-a0.025-b0.1-HSD_-4-t3 ok not run 
+B-K5-a0.025-b0.1-HSD_-4-t4 ok error 
+B-K5-a0.025-b0.2-LDOF-t1 ok ok 
+B-K5-a0.025-b0.2-LDOF-t2 ok not run 
+B-K5-a0.025-b0.2-LDOF-t3 ok not run 
+B-K5-a0.025-b0.2-LDOF-t4 ok error 
+B-K5-a0.025-b0.2-LDPocock-t1 ok ok 
+B-K5-a0.025-b0.2-LDPocock-t2 ok not run 
+B-K5-a0.025-b0.2-LDPocock-t3 ok not run 
+B-K5-a0.025-b0.2-LDPocock-t4 ok error 
+B-K5-a0.025-b0.2-Power_3-t1 ok ok 
+B-K5-a0.025-b0.2-Power_3-t2 ok not run 
+B-K5-a0.025-b0.2-Power_3-t3 ok not run 
+B-K5-a0.025-b0.2-Power_3-t4 ok error 
+B-K5-a0.025-b0.2-HSD_-4-t1 ok ok 
+B-K5-a0.025-b0.2-HSD_-4-t2 ok not run 
+B-K5-a0.025-b0.2-HSD_-4-t3 ok not run 
+B-K5-a0.025-b0.2-HSD_-4-t4 ok error 
+B-K5-a0.05-b0.1-LDOF-t1 ok ok 
+B-K5-a0.05-b0.1-LDOF-t2 ok not run 
+B-K5-a0.05-b0.1-LDOF-t3 ok not run 
+B-K5-a0.05-b0.1-LDOF-t4 ok error 
+B-K5-a0.05-b0.1-LDPocock-t1 ok ok 
+B-K5-a0.05-b0.1-LDPocock-t2 ok not run 
+B-K5-a0.05-b0.1-LDPocock-t3 ok not run 
+B-K5-a0.05-b0.1-LDPocock-t4 ok error 
+B-K5-a0.05-b0.1-Power_3-t1 ok ok 
+B-K5-a0.05-b0.1-Power_3-t2 ok not run 
+B-K5-a0.05-b0.1-Power_3-t3 ok not run 
+B-K5-a0.05-b0.1-Power_3-t4 ok error 
+B-K5-a0.05-b0.1-HSD_-4-t1 ok ok 
+B-K5-a0.05-b0.1-HSD_-4-t2 ok not run 
+B-K5-a0.05-b0.1-HSD_-4-t3 ok not run 
+B-K5-a0.05-b0.1-HSD_-4-t4 ok error 
+B-K5-a0.05-b0.2-LDOF-t1 ok ok 
+B-K5-a0.05-b0.2-LDOF-t2 ok not run 
+B-K5-a0.05-b0.2-LDOF-t3 ok not run 
+B-K5-a0.05-b0.2-LDOF-t4 ok error 
+B-K5-a0.05-b0.2-LDPocock-t1 ok ok 
+B-K5-a0.05-b0.2-LDPocock-t2 ok not run 
+B-K5-a0.05-b0.2-LDPocock-t3 ok not run 
+B-K5-a0.05-b0.2-LDPocock-t4 ok error 
+B-K5-a0.05-b0.2-Power_3-t1 ok ok 
+B-K5-a0.05-b0.2-Power_3-t2 ok not run 
+B-K5-a0.05-b0.2-Power_3-t3 ok not run 
+B-K5-a0.05-b0.2-Power_3-t4 ok error 
+B-K5-a0.05-b0.2-HSD_-4-t1 ok ok 
+B-K5-a0.05-b0.2-HSD_-4-t2 ok not run 
+B-K5-a0.05-b0.2-HSD_-4-t3 ok not run 
+B-K5-a0.05-b0.2-HSD_-4-t4 ok error 
+B-K6-a0.025-b0.1-LDOF-t1 ok ok 
+B-K6-a0.025-b0.1-LDOF-t2 ok not run 
+B-K6-a0.025-b0.1-LDOF-t3 ok not run 
+B-K6-a0.025-b0.1-LDOF-t4 ok error 
+B-K6-a0.025-b0.1-LDPocock-t1 ok ok 
+B-K6-a0.025-b0.1-LDPocock-t2 ok not run 
+B-K6-a0.025-b0.1-LDPocock-t3 ok not run 
+B-K6-a0.025-b0.1-LDPocock-t4 ok error 
+B-K6-a0.025-b0.1-Power_3-t1 ok ok 
+B-K6-a0.025-b0.1-Power_3-t2 ok not run 
+B-K6-a0.025-b0.1-Power_3-t3 ok not run 
+B-K6-a0.025-b0.1-Power_3-t4 ok error 
+B-K6-a0.025-b0.1-HSD_-4-t1 ok ok 
+B-K6-a0.025-b0.1-HSD_-4-t2 ok not run 
+B-K6-a0.025-b0.1-HSD_-4-t3 ok not run 
+B-K6-a0.025-b0.1-HSD_-4-t4 ok error 
+B-K6-a0.025-b0.2-LDOF-t1 ok ok 
+B-K6-a0.025-b0.2-LDOF-t2 ok not run 
+B-K6-a0.025-b0.2-LDOF-t3 ok not run 
+B-K6-a0.025-b0.2-LDOF-t4 ok error 
+B-K6-a0.025-b0.2-LDPocock-t1 ok ok 
+B-K6-a0.025-b0.2-LDPocock-t2 ok not run 
+B-K6-a0.025-b0.2-LDPocock-t3 ok not run 
+B-K6-a0.025-b0.2-LDPocock-t4 ok error 
+B-K6-a0.025-b0.2-Power_3-t1 ok ok 
+B-K6-a0.025-b0.2-Power_3-t2 ok not run 
+B-K6-a0.025-b0.2-Power_3-t3 ok not run 
+B-K6-a0.025-b0.2-Power_3-t4 ok error 
+B-K6-a0.025-b0.2-HSD_-4-t1 ok ok 
+B-K6-a0.025-b0.2-HSD_-4-t2 ok not run 
+B-K6-a0.025-b0.2-HSD_-4-t3 ok not run 
+B-K6-a0.025-b0.2-HSD_-4-t4 ok error 
+B-K6-a0.05-b0.1-LDOF-t1 ok ok 
+B-K6-a0.05-b0.1-LDOF-t2 ok not run 
+B-K6-a0.05-b0.1-LDOF-t3 ok not run 
+B-K6-a0.05-b0.1-LDOF-t4 ok error 
+B-K6-a0.05-b0.1-LDPocock-t1 ok ok 
+B-K6-a0.05-b0.1-LDPocock-t2 ok not run 
+B-K6-a0.05-b0.1-LDPocock-t3 ok not run 
+B-K6-a0.05-b0.1-LDPocock-t4 ok error 
+B-K6-a0.05-b0.1-Power_3-t1 ok ok 
+B-K6-a0.05-b0.1-Power_3-t2 ok not run 
+B-K6-a0.05-b0.1-Power_3-t3 ok not run 
+B-K6-a0.05-b0.1-Power_3-t4 ok error 
+B-K6-a0.05-b0.1-HSD_-4-t1 ok ok 
+B-K6-a0.05-b0.1-HSD_-4-t2 ok not run 
+B-K6-a0.05-b0.1-HSD_-4-t3 ok not run 
+B-K6-a0.05-b0.1-HSD_-4-t4 ok error 
+B-K6-a0.05-b0.2-LDOF-t1 ok ok 
+B-K6-a0.05-b0.2-LDOF-t2 ok not run 
+B-K6-a0.05-b0.2-LDOF-t3 ok not run 
+B-K6-a0.05-b0.2-LDOF-t4 ok error 
+B-K6-a0.05-b0.2-LDPocock-t1 ok ok 
+B-K6-a0.05-b0.2-LDPocock-t2 ok not run 
+B-K6-a0.05-b0.2-LDPocock-t3 ok not run 
+B-K6-a0.05-b0.2-LDPocock-t4 ok error 
+B-K6-a0.05-b0.2-Power_3-t1 ok ok 
+B-K6-a0.05-b0.2-Power_3-t2 ok not run 
+B-K6-a0.05-b0.2-Power_3-t3 ok not run 
+B-K6-a0.05-b0.2-Power_3-t4 ok error 
+B-K6-a0.05-b0.2-HSD_-4-t1 ok ok 
+B-K6-a0.05-b0.2-HSD_-4-t2 ok not run 
+B-K6-a0.05-b0.2-HSD_-4-t3 ok not run 
+B-K6-a0.05-b0.2-HSD_-4-t4 ok error 
+C-T1-LDOF-t1 ok ok 
+C-T1-LDOF-t2 ok not run 
+C-T1-LDOF-t3 ok not run 
+C-T1-LDOF-t4 ok error 
+C-T1-LDPocock-t1 ok ok 
+C-T1-LDPocock-t2 ok not run 
+C-T1-LDPocock-t3 ok not run 
+C-T1-LDPocock-t4 ok error 
+C-T1-Power_3-t1 ok ok 
+C-T1-Power_3-t2 ok not run 
+C-T1-Power_3-t3 ok not run 
+C-T1-Power_3-t4 ok error 
+C-T1-HSD_-4-t1 ok ok 
+C-T1-HSD_-4-t2 ok not run 
+C-T1-HSD_-4-t3 ok not run 
+C-T1-HSD_-4-t4 ok error 
+C-T2-LDOF-t1 ok ok 
+C-T2-LDOF-t2 ok not run 
+C-T2-LDOF-t3 ok not run 
+C-T2-LDOF-t4 ok error 
+C-T2-LDPocock-t1 ok ok 
+C-T2-LDPocock-t2 ok not run 
+C-T2-LDPocock-t3 ok not run 
+C-T2-LDPocock-t4 ok error 
+C-T2-Power_3-t1 ok ok 
+C-T2-Power_3-t2 ok not run 
+C-T2-Power_3-t3 ok not run 
+C-T2-Power_3-t4 ok error 
+C-T2-HSD_-4-t1 ok ok 
+C-T2-HSD_-4-t2 ok not run 
+C-T2-HSD_-4-t3 ok not run 
+C-T2-HSD_-4-t4 ok error 
+C-T3-LDOF-t1 ok ok 
+C-T3-LDOF-t2 ok not run 
+C-T3-LDOF-t3 ok not run 
+C-T3-LDOF-t4 ok error 
+C-T3-LDPocock-t1 ok ok 
+C-T3-LDPocock-t2 ok not run 
+C-T3-LDPocock-t3 ok not run 
+C-T3-LDPocock-t4 ok error 
+C-T3-Power_3-t1 ok ok 
+C-T3-Power_3-t2 ok not run 
+C-T3-Power_3-t3 ok not run 
+C-T3-Power_3-t4 ok error 
+C-T3-HSD_-4-t1 ok ok 
+C-T3-HSD_-4-t2 ok not run 
+C-T3-HSD_-4-t3 ok not run 
+C-T3-HSD_-4-t4 ok error 
+D-ConditionalErrorSpending-1 ok ok 
+D-ConditionalErrorSpending-2 ok ok 
+D-ConditionalErrorSpending-3 ok ok 
+D-gsDesignPackageOverview-4 ok error 
+D-nNormal-5 ok error 
+GSDESIGN-REFERENCE: A=60 sets; designs=373; default ok=373 error=0; tight 1e-12:95 error:278; 246.3 s
+gsDesign reference: 246.8 s
+RPACT G grid: 24 designs (3.7 s)
+RPACT S scenarios: 6 (440.3 s)
+RPACT-REFERENCE: G=24 exact designs, S=6 scenarios, replay rows=1341871 (443.2 s)
+rpact reference: 444.4 s
+Warning message:
+package 'rpact' was built under R version 4.6.1 
+rpact replay data reproduced: 6 files, SHA-256 identical
+APP fixed: A=60 designs=373 G=24 S=6 (74.5 s) -> .validate-work\app_fixed.json
+Planted defect P1 (B-K4-a0.025-b0.1-LDOF-t1 upper bound look 2 x (1 + 1e-8)): gate1a 15207/15208 -> FAIL as required
+Planted defect P2 (configuration C-T1-LDOF-t1 dropped from the app output): gate1a 15188/15208 -> FAIL as required
+Planted defect P3 (S2 replay row 96: rejection flag flipped 1 -> 0): gate2 10735397/10735398 -> FAIL as required
+fixed    gate1a 15208/15208 checks pass - matches expected/paper_values.json
+fixed    gate1b 2422/2422 checks pass - matches expected/paper_values.json
+fixed    gate2  10735398/10735398 checks pass - matches expected/paper_values.json
+fixed    gate3  950/950 checks pass - matches expected/paper_values.json
+original gate1a 3186/15208 checks pass - matches expected/paper_values.json
+original gate1b 0/2422 checks pass - matches expected/paper_values.json
+original gate2  0/10735398 checks pass - matches expected/paper_values.json
+original gate3  0/950 checks pass - matches expected/paper_values.json
+adaptsim gate1a 2630/15208 checks pass - matches expected/paper_values.json
+adaptsim gate1b 0/2422 checks pass - matches expected/paper_values.json
+adaptsim gate2  0/10735398 checks pass - matches expected/paper_values.json
+adaptsim gate3  800/950 checks pass - matches expected/paper_values.json
+Runtime: 1109.8 seconds
+10753978/10753978 checks pass (fixed app, allmeta 72fa15c765a937dfb4188946aaa0bd5079d1350c)
