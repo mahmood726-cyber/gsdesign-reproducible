@@ -1,0 +1,23 @@
+{
+  "P1": {
+    "defect": "B-K4-a0.025-b0.1-LDOF-t1 upper bound look 2 x (1 + 1e-8)",
+    "gate": "gate1a",
+    "pass": 15207,
+    "n": 15208,
+    "failed": true
+  },
+  "P2": {
+    "defect": "configuration C-T1-LDOF-t1 dropped from the app output",
+    "gate": "gate1a",
+    "pass": 15188,
+    "n": 15208,
+    "failed": true
+  },
+  "P3": {
+    "defect": "S2 replay row 96: rejection flag flipped 1 -> 0",
+    "gate": "gate2",
+    "pass": 10735397,
+    "n": 10735398,
+    "failed": true
+  }
+}

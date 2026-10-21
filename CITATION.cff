@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this validation archive."
+title: "Group-sequential design in the browser: validation against the R packages gsDesign and rpact"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+    orcid: "https://orcid.org/0000-0001-9107-3704"
+version: 1.0.0
+license: MIT
+references:
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/allmeta
+    notes: "isDerivedFrom; gsdesign page at branch f1000/p27-gsdesign commit 72fa15c765a937dfb4188946aaa0bd5079d1350c (not yet merged at archive build time); original page at main commit 9364429f8601dd5390712df42d32c4affbca6688"
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    version: "<ALLMETA_RELEASE>"
+    url: "<ALLMETA_RELEASE>"
+    notes: "isDerivedFrom; the next allmeta release (pending); DOI <ALLMETA_RELEASE_DOI>"
+  - type: software
+    title: AdaptSim
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/adaptsim
+    notes: "original engine measured before correction, commit 7f478f5f15c2056152d217b742ea122622881e9d"

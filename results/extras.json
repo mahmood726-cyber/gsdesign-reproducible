@@ -1,0 +1,60 @@
+{
+ "adaptsim_normalCDF_max_abs_error": 7.451657402235412e-8,
+ "at_z": 0.717,
+ "k10_design_ms": [
+  {
+   "testType": 1,
+   "median_ms": 74.8886
+  },
+  {
+   "testType": 2,
+   "median_ms": 66.5719
+  },
+  {
+   "testType": 3,
+   "median_ms": 1109.6771
+  },
+  {
+   "testType": 4,
+   "median_ms": 97.7561
+  }
+ ],
+ "worked_example_sim": [
+  {
+   "alternative": 0,
+   "overallReject": 0.026680000000000002,
+   "earlyStop": 0.009930000000000001,
+   "expectedNumberOfSubjects": 5982.96,
+   "rejectPerStage": [
+    0,
+    0.00143,
+    0.0085,
+    0.01675
+   ]
+  },
+  {
+   "alternative": 0.013125,
+   "overallReject": 0.55504,
+   "earlyStop": 0.3066,
+   "expectedNumberOfSubjects": 5429.655,
+   "rejectPerStage": [
+    0.00043,
+    0.07277,
+    0.2334,
+    0.24844
+   ]
+  },
+  {
+   "alternative": 0.0175,
+   "overallReject": 0.80114,
+   "earlyStop": 0.54172,
+   "expectedNumberOfSubjects": 4931.58,
+   "rejectPerStage": [
+    0.00162,
+    0.16732,
+    0.37278,
+    0.25942
+   ]
+  }
+ ]
+}

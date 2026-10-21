@@ -1,0 +1,35 @@
+{
+ "fixed": {
+  "repository": "https://github.com/mahmood726-cyber/allmeta",
+  "ref": "branch f1000/p27-gsdesign",
+  "commit": "72fa15c765a937dfb4188946aaa0bd5079d1350c",
+  "files": {
+   "gsdesign/index.html": "b1684eff651b649c11a7c2d02e930be7854baa5d",
+   "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "shared/gsdesign.js": "bb09063418124a7ec90b1aec98daa75b47f043f3",
+   "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+   "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd"
+  }
+ },
+ "original": {
+  "repository": "https://github.com/mahmood726-cyber/allmeta",
+  "ref": "main",
+  "commit": "9364429f8601dd5390712df42d32c4affbca6688",
+  "files": {
+   "gsdesign/index.html": "cad443c350d7a9f28ad281c83d1caf8dd5664384",
+   "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "shared/gsdesign.js": "bbb9a4926179fcbbc6dc78701a85c75bf58b5d93",
+   "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+   "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd"
+  }
+ },
+ "adaptsim": {
+  "repository": "https://github.com/mahmood726-cyber/adaptsim",
+  "ref": "master",
+  "commit": "7f478f5f15c2056152d217b742ea122622881e9d",
+  "files": {
+   "adaptsim.html": "f5935a45d260078497d6aabc174decbdcd830069",
+   "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "original": {
+  "pass": 3186,
+  "n": 15208,
+  "fails_by_quantity": {
+   "n_I": 1457,
+   "upper_bound": 1162,
+   "upper_prob0": 1457,
+   "upper_prob1": 1457,
+   "en": 746,
+   "nominal_p": 1012,
+   "upper_spend": 450,
+   "lower_bound": 1026,
+   "lower_spend": 1085,
+   "lower_prob0": 1085,
+   "lower_prob1": 1085
+  },
+  "t1_upper_bound_fail_with_value": 186,
+  "t1_upper_bound_max_diff": 4.32126378581593e-07,
+  "t2_upper_bound_fail_with_value": 205,
+  "t2_upper_bound_max_diff": 0.130329892254236,
+  "t3_upper_bound_fail_with_value": 188,
+  "t3_upper_bound_max_diff": 0.101949557945232,
+  "t4_upper_bound_fail_with_value": 187,
+  "t4_upper_bound_max_diff": 0.000564416846711298,
+  "spending_fails": 0,
+  "spending_max_diff": null,
+  "t4_lower_bound_max_diff": 2.86234064705079,
+  "missing_output_checks": 9812
+ },
+ "adaptsim": {
+  "pass": 2630,
+  "n": 15208,
+  "fails_by_quantity": {
+   "spend": 64,
+   "n_I": 1457,
+   "upper_bound": 1288,
+   "upper_spend": 643,
+   "upper_prob0": 1457,
+   "upper_prob1": 1457,
+   "en": 746,
+   "nominal_p": 1457,
+   "lower_bound": 1043,
+   "lower_spend": 796,
+   "lower_prob0": 1085,
+   "lower_prob1": 1085
+  },
+  "t1_upper_bound_fail_with_value": 223,
+  "t1_upper_bound_max_diff": 6.47016550606822e-05,
+  "t2_upper_bound_fail_with_value": 223,
+  "t2_upper_bound_max_diff": 0.130346231662462,
+  "t3_upper_bound_fail_with_value": 223,
+  "t3_upper_bound_max_diff": 0.101949898302081,
+  "t4_upper_bound_fail_with_value": 222,
+  "t4_upper_bound_max_diff": 0.000564108153138819,
+  "spending_fails": 64,
+  "spending_max_diff": 1.40437533630022e-07,
+  "t4_lower_bound_max_diff": 2.86234105567025,
+  "missing_output_checks": 9279
+ }
+}

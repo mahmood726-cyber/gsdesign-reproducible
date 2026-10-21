@@ -1,0 +1,69 @@
+{
+  "fixed": {
+    "gate1a": {
+      "pass": 15208,
+      "n": 15208,
+      "max_normalised_diff": 3.33490732698127e-11
+    },
+    "gate1b": {
+      "pass": 2422,
+      "n": 2422,
+      "max_normalised_diff": 3.33490732698127e-11
+    },
+    "gate2": {
+      "pass": 10735398,
+      "n": 10735398,
+      "max_normalised_diff": 1.27769951815503e-14
+    },
+    "gate3": {
+      "pass": 950,
+      "n": 950,
+      "max_normalised_diff": 2.69786356342013
+    }
+  },
+  "original": {
+    "gate1a": {
+      "pass": 3186,
+      "n": 15208,
+      "max_normalised_diff": 2.86234064705079
+    },
+    "gate1b": {
+      "pass": 0,
+      "n": 2422,
+      "max_normalised_diff": 0
+    },
+    "gate2": {
+      "pass": 0,
+      "n": 10735398,
+      "max_normalised_diff": 0
+    },
+    "gate3": {
+      "pass": 0,
+      "n": 950,
+      "max_normalised_diff": 0
+    }
+  },
+  "adaptsim": {
+    "gate1a": {
+      "pass": 2630,
+      "n": 15208,
+      "max_normalised_diff": 2.86234105567025
+    },
+    "gate1b": {
+      "pass": 0,
+      "n": 2422,
+      "max_normalised_diff": 0
+    },
+    "gate2": {
+      "pass": 0,
+      "n": 10735398,
+      "max_normalised_diff": 0
+    },
+    "gate3": {
+      "pass": 800,
+      "n": 950,
+      "max_normalised_diff": 2.82948604588368
+    }
+  },
+  "_note": "pass/n per variant and gate; validate.R requires these exactly (max_normalised_diff is informative)"
+}
