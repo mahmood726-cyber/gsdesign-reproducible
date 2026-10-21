@@ -26,7 +26,20 @@
   "spending_fails": 0,
   "spending_max_diff": null,
   "t4_lower_bound_max_diff": 2.86234064705079,
-  "missing_output_checks": 9812
+  "missing_output_checks": 9812,
+  "design_status": {
+   "ok": 309,
+   "timeout": 64
+  },
+  "timeout_K": [
+   "K6"
+  ],
+  "colcorona_upper_bound": [
+   3.919927969080301,
+   2.7739525452445166,
+   2.2982425006884313,
+   2.0426384852794373
+  ]
  },
  "adaptsim": {
   "pass": 2630,
@@ -56,6 +69,19 @@
   "spending_fails": 64,
   "spending_max_diff": 1.40437533630022e-07,
   "t4_lower_bound_max_diff": 2.86234105567025,
-  "missing_output_checks": 9279
+  "missing_output_checks": 9279,
+  "design_status": {
+   "ok": 309,
+   "timeout": 64
+  },
+  "timeout_K": [
+   "K6"
+  ],
+  "colcorona_upper_bound": [
+   3.9198287568398524,
+   2.773949160871001,
+   2.298245975722839,
+   2.0426388031614255
+  ]
  }
 }

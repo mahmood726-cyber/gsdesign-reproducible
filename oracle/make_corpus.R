@@ -38,10 +38,12 @@ ALLOWED <- c("k", "test.type", "alpha", "beta", "timing", "sfu", "sfupar", "sfl"
              "delta0", "endpoint", "tol", "r")
 # every call to gsDesign() in the parsed code, via the parser's token table
 find_calls <- function(code) {
+  # parse data is only kept when these options are on (sys.source(keep.source = FALSE) turns keep.source off)
+  op <- options(keep.source = TRUE, keep.parse.data = TRUE); on.exit(options(op))
   ex <- parse(text = code, keep.source = TRUE)
   pd <- utils::getParseData(ex, includeText = TRUE)
   fc <- pd[pd$token == "SYMBOL_FUNCTION_CALL" & pd$text == "gsDesign", ]
-  lapply(seq_len(nrow(fc)), function(i) {
+  lapply(seq_len(NROW(fc)), function(i) {
     callid <- pd$parent[pd$id == pd$parent[pd$id == fc$id[i]]]   # SYMBOL_FUNCTION_CALL -> expr -> call expr
     parse(text = pd$text[pd$id == callid], keep.source = FALSE)[[1]]
   })

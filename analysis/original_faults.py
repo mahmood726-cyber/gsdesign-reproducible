@@ -23,6 +23,12 @@ for v in ("original", "adaptsim"):
     d = num(sel("lower_bound", "4"))
     r["t4_lower_bound_max_diff"] = max(d) if d else None
     r["missing_output_checks"] = len([x for x in f if "no app output" in x["what"]])
+    app = json.load(open(f"results/app_{v}.json", encoding="utf-8"))
+    st = collections.Counter(d["default"]["status"] for d in app["designs"])
+    r["design_status"] = dict(st)
+    r["timeout_K"] = sorted({d["id"].split("-")[1] for d in app["designs"] if d["default"]["status"] == "timeout"})
+    col = next(d for d in app["designs"] if d["id"] == "B-K4-a0.025-b0.2-LDOF-t2")["default"]
+    r["colcorona_upper_bound"] = col.get("upper_bound")
     out[v] = r
 json.dump(out, open("results/original_faults.json", "w", encoding="utf-8", newline="\n"), indent=1)
 print(json.dumps(out, indent=1))

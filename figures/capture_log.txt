@@ -1,0 +1,11 @@
+Figure capture record (2026-10-21, host BASEIMAGE, Windows 11 Pro 10.0.22631)
+Browser: Microsoft Edge 155.0.4283.62, headless (--headless=new), device scale factor 2, separate temporary profile.
+Page: app/fixed (allmeta 72fa15c765a937dfb4188946aaa0bd5079d1350c) served by "python -m http.server 8766 --bind 127.0.0.1
+--directory app/fixed"; script: figures/capture.ps1 http://127.0.0.1:8766/gsdesign/ <out>.
+Inputs: entered only through the page's #hash (see capture.ps1); the page ran its own boundary computation and, for
+Figure 2, its own simulation (100,000 trials per difference, seed 20261021).
+Raw captures: captured/raw_fig1.png (2800 x 2500), captured/raw_fig2.png (2800 x 3800).
+Post-processing (figures/totif.py, Pillow 13.0.0): crop to the panels shown (Figure 1 rows 0-1964; Figure 2 rows 0-3029),
+PNG and RGB TIFF with LZW compression at 300 dpi; each TIFF re-opened and checked (mode RGB, tiff_lzw, 300 dpi): PASS.
+Displayed values cross-checked: Figure 1 bounds 4.3326/2.9631/2.3590/2.0141 and 1.0196 = results/worked_example_gsdesign.json
+(gsDesign) to 4 decimals; Figure 2 table values = results/extras.json worked_example_sim (same engine and inputs in Node).
