@@ -4,8 +4,8 @@ Validated page: the allmeta group-sequential page (`gsdesign/index.html` with `s
 `f1000/p27-gsdesign` of https://github.com/mahmood726-cyber/allmeta, commit `72fa15c765a937dfb4188946aaa0bd5079d1350c` (`app/fixed/`). Original engines
 measured before correction: allmeta main at commit `9364429f8601dd5390712df42d32c4affbca6688` (`app/original/`) and the
 AdaptSim page it was ported from, https://github.com/mahmood726-cyber/adaptsim at commit
-`7f478f5f15c2056152d217b742ea122622881e9d` (`app/adaptsim/`). At archive build time the branch was not merged. Release: the
-next allmeta release (pending), <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>.
+`7f478f5f15c2056152d217b742ea122622881e9d` (`app/adaptsim/`). At archive build time the branch was not merged. Release: allmeta
+v1.10.0, https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927.
 
 ## What is validated (two scopes, one page)
 

@@ -17,7 +17,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "<ALLMETA_RELEASE>",
+      "identifier": "https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0",
       "relation": "isDerivedFrom",
       "scheme": "url"
     },
@@ -27,5 +27,5 @@
       "scheme": "url"
     }
   ],
-  "description": "Validation of the allmeta group-sequential page (gsdesign/, shared/gsdesign.js; branch f1000/p27-gsdesign commit 72fa15c765a937dfb4188946aaa0bd5079d1350c) against R gsDesign 3.11.0 (1,380 spending values and 373 designs: 15,208/15,208 checks at defaults, 2,422/2,422 at tol 1e-12) and rpact 4.4.0 (adaptive sample-size re-estimation replayed for 600,000 simulated trials: 10,735,398/10,735,398 checks; Monte Carlo 950/950). Original allmeta page (commit 9364429) 3,186/15,208 boundary checks; original AdaptSim (commit 7f478f5) 2,630/15,208 and 800/950. The next allmeta release (pending): <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+  "description": "Validation of the allmeta group-sequential page (gsdesign/, shared/gsdesign.js; branch f1000/p27-gsdesign commit 72fa15c765a937dfb4188946aaa0bd5079d1350c) against R gsDesign 3.11.0 (1,380 spending values and 373 designs: 15,208/15,208 checks at defaults, 2,422/2,422 at tol 1e-12) and rpact 4.4.0 (adaptive sample-size re-estimation replayed for 600,000 simulated trials: 10,735,398/10,735,398 checks; Monte Carlo 950/950). Original allmeta page (commit 9364429) 3,186/15,208 boundary checks; original AdaptSim (commit 7f478f5) 2,630/15,208 and 800/950. allmeta release v1.10.0: https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927."
 }

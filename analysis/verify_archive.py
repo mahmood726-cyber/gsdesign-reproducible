@@ -1,7 +1,7 @@
 """Archive verifier (Python 3 standard library only). Run from the archive root: python analysis/verify_archive.py
 Checks: (1) SHA-256 inventory (SOURCE_SHA256.json) covers exactly the files present; (2) every app snapshot file equals the
 git blob recorded in app/source-manifest.json (git blob SHA-1 recomputed); (3) CITATION.cff and .zenodo.json carry the
-<ALLMETA_RELEASE> / <ALLMETA_RELEASE_DOI> placeholders and no other unresolved tokens; (4) expected/paper_values.json gate
+allmeta release v1.10.0 and DOI 10.5281/zenodo.24515927 and no unresolved tokens; (4) expected/paper_values.json gate
 counts are internally consistent (pass <= n, same n for every variant); (5) text hygiene: no CR line endings or trailing
 whitespace in archive tooling."""
 import hashlib, json, os, sys
@@ -40,8 +40,8 @@ print(f"app snapshots: {n} files equal their git blobs")
 
 for f in ("CITATION.cff", ".zenodo.json"):
     t = open(f, encoding="utf-8").read()
-    if "<ALLMETA_RELEASE>" not in t or "<ALLMETA_RELEASE_DOI>" not in t:
-        fail(f"{f} lacks the <ALLMETA_RELEASE> / <ALLMETA_RELEASE_DOI> placeholders")
+    if "v1.10.0" not in t or "10.5281/zenodo.24515927" not in t or "<ALLMETA" in t:
+        fail(f"{f} lacks the allmeta release v1.10.0 and DOI 10.5281/zenodo.24515927")
 json.load(open(".zenodo.json", encoding="utf-8"))
 
 exp = json.load(open("expected/paper_values.json", encoding="utf-8"))
